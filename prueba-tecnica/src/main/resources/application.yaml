@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: prueba-tecnica
+
+clients:
+  pet:
+    base-url: https://petstore.swagger.io/v2
